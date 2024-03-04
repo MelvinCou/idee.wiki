@@ -1,5 +1,5 @@
 ## Git architecture 
-![Github flow descriptive image](file:///home/nokomi/Screenshots/Screenshot%20from%202024-03-04%2015-52-44.png)
+![Github flow descriptive image](https://user-images.githubusercontent.com/6351798/48032310-63842400-e114-11e8-8db0-06dc0504dcb5.png)
 
 ## Git Conventions
 Developer une fonctionnalité : le ticket est valide si le test a passé;

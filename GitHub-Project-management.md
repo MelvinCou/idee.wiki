@@ -1,5 +1,5 @@
 ## Git architecture 
-Github flow : une feature -> une branche
+![Github flow descriptive image](file:///home/nokomi/Screenshots/Screenshot%20from%202024-03-04%2015-52-44.png)
 
 ## Git Conventions
 Developer une fonctionnalité : le ticket est valide si le test a passé;

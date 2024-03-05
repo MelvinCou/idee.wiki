@@ -6,13 +6,14 @@ Redis pour du cache et éviter de faire trop de requêtes aux autres API
 
 Front : Typescript
 - [Vue3 (framework JS)](https://vuejs.org/)
+- [Pinia (cache pour Vue)](https://pinia.vuejs.org/)
 - [TailwindCSS (framework CSS)](https://tailwindcss.com/)
 - [Vite (serveur de développement)](https://vitejs.dev/)
 - [Yarn (gestionnaire de paquets)](https://yarnpkg.com/)
 
 Back : Golang
-- [gin (Framework web)](https://github.com/gin-gonic/gin)
-- [swag (Documentation Swagger)](https://github.com/swaggo/swag)
+- [gin (framework web)](https://github.com/gin-gonic/gin)
+- [swag (documentation Swagger)](https://github.com/swaggo/swag)
 
 Avantages du golang :
 - Performances

@@ -11,11 +11,14 @@ Front : Typescript
 - [Vite (serveur de développement)](https://vitejs.dev/)
 - [Yarn (gestionnaire de paquets)](https://yarnpkg.com/)
 
+Avantages du Typescript :
+- Surcouche du Javascript pour ajouter le typage
+
 Back : Golang
 - [gin (framework web)](https://github.com/gin-gonic/gin)
 - [swag (documentation Swagger)](https://github.com/swaggo/swag)
 
-Avantages du golang :
+Avantages du Golang :
 - Performances
 - Compilation statique
 - Bibliothèque standard riche

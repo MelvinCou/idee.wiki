@@ -12,7 +12,7 @@ Front : Typescript
 - [Yarn (gestionnaire de paquets)](https://yarnpkg.com/)
 
 Avantages du Typescript :
-- Surcouche du Javascript pour ajouter le typage
+- Surcouche du Javascript pour ajouter du typage
 
 Back : Golang
 - [gin (framework web)](https://github.com/gin-gonic/gin)

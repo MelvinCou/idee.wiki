@@ -10,9 +10,14 @@ Front : Typescript
 - [Vite (serveur de développement)](https://vitejs.dev/)
 - [Yarn (gestionnaire de paquets)](https://yarnpkg.com/)
 
-Back : golang
+Back : Golang
 - [gin (Framework web)](https://github.com/gin-gonic/gin)
 - [swag (Documentation Swagger)](https://github.com/swaggo/swag)
+Avantages du golang :
+- Performances
+- Compilation statique
+- Bibliothèque standard riche
+- Gestionnaire de paquets et outil de tests unitaires embarqués
 
 Environnement de développement : [Devcontainers](https://containers.dev/)
 

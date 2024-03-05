@@ -5,8 +5,10 @@ Pas de BDD.
 Redis pour du cache et éviter de faire trop de requêtes aux autres API
 
 Front : Typescript
-- [Vue3](https://vuejs.org/)
-- [TailwindCSS](https://tailwindcss.com/)
+- [Vue3 (framework JS)](https://vuejs.org/)
+- [TailwindCSS (framework CSS)](https://tailwindcss.com/)
+- [Vite (serveur de développement)](https://vitejs.dev/)
+- [Yarn (gestionnaire de paquets)](https://yarnpkg.com/)
 
 Back : golang
 - [gin (Framework)](https://github.com/gin-gonic/gin)

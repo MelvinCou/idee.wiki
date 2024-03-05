@@ -11,7 +11,7 @@ Front : Typescript
 - [Yarn (gestionnaire de paquets)](https://yarnpkg.com/)
 
 Back : golang
-- [gin (Framework)](https://github.com/gin-gonic/gin)
+- [gin (Framework web)](https://github.com/gin-gonic/gin)
 - [swag (Documentation Swagger)](https://github.com/swaggo/swag)
 
 Environnement de développement : [Devcontainers](https://containers.dev/)

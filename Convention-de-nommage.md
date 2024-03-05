@@ -70,7 +70,7 @@ Les règles sont les mêmes que pour la partie Sujet.
 
   **Exemple** :
   ```sh
-  git commit -m 'feat(ansible):Infinite loop when pressing Alt-F4
+  git commit -m 'feat(ansible): Infinite loop when pressing Alt-F4
 
   This was caused by a missing check in the event loop
   The program now checks when the window is set to close

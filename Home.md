@@ -1,10 +1,12 @@
-# Technos
+# Technologies utilisées
 
 Pas de BDD.
 
 Redis pour du cache et éviter de faire trop de requêtes aux autres API
 
-Front : TS (Vue3), TailwindCSS
+Front : Typescript
+- [Vue3](https://vuejs.org/)
+- [TailwindCSS](https://tailwindcss.com/)
 
 Back : golang
 - [gin (Framework)](https://github.com/gin-gonic/gin)

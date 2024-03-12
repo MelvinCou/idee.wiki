@@ -10,6 +10,7 @@ Front : Typescript
 - [TailwindCSS (framework CSS)](https://tailwindcss.com/)
 - [Vite (serveur de développement)](https://vitejs.dev/)
 - [Yarn (gestionnaire de paquets)](https://yarnpkg.com/)
+- [Vuetify (bibliothèque de composants vue)](https://vuetifyjs.com/en/getting-started/wireframes/#examples)
 
 Avantages du Typescript :
 - Surcouche du Javascript pour ajouter du typage

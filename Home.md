@@ -22,7 +22,6 @@ Back : Golang
 Avantages du Golang :
 - Performances
 - Compilation statique
-- Bibliothèque standard riche
 - Gestionnaire de paquets et outil de tests unitaires embarqués
 
 Environnement de développement : [Devcontainers](https://containers.dev/)

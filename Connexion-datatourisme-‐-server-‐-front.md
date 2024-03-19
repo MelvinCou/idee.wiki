@@ -1,11 +1,11 @@
 # Datatourisme
 
-Deux composants :
+## Composants principaux
 
 - Base de données Blazegraph, contient toutes les données
 - Serveur php, met à disposition les données avec une API graphQL
 
-Arborescence
+## Arborescence
 
 ```sh
 database
@@ -20,12 +20,12 @@ database
 
 # Server
 
-Deux composants :
+## Composants principaux
 
 - Client graphQL qui intéroge le serveur php
 - Serveur web classique
 
-Arborescence
+## Arborescence
 
 ```sh
 server
@@ -38,6 +38,45 @@ server
 │   ├── genqlient.graphql # Requêtes graphQL à écrire
 │   └── schema.graphql # Schéma des données mise à disposition par datatourisme, ne pas modifier
 └── main.go # point d'entrée du programme
+```
+
+## Process de dev
+
+1. Générer une requête graphQL dans `graphql/genqlient.graphql` :
+
+```graphql
+query GetTotal {
+  poi {
+    total
+  }
+}
+```
+
+2. Lancer la génération en code Golang :
+
+```sh
+go run github.com/Khan/genqlient
+```
+
+3. Réutiliser le code généré de `graphql/generated.go` dans un controller :
+
+```go
+package controllers
+
+import (
+	"net/http"
+	"server/graphql"
+
+	"github.com/gin-gonic/gin"
+)
+
+func Total(ctx *gin.Context) {
+	r, err := graphql.GetTotal(ctx, graphql.Client)
+	if err != nil {
+		ctx.JSON(http.StatusInternalServerError, err.Error())
+	}
+	ctx.JSON(http.StatusOK, r)
+}
 ```
 
 # Front

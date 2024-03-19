@@ -71,12 +71,18 @@ import (
 )
 
 func Total(ctx *gin.Context) {
-	r, err := graphql.GetTotal(ctx, graphql.Client)
+	r, err := graphql.GetTotal(ctx, graphql.Client) # méthode disponible dans graphql/generated.go
 	if err != nil {
 		ctx.JSON(http.StatusInternalServerError, err.Error())
 	}
 	ctx.JSON(http.StatusOK, r)
 }
+```
+
+4. Générer la documentation Swagger pour pouvoir être réutilisé dans le front :
+
+```sh
+swag init
 ```
 
 # Front

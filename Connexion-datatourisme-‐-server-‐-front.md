@@ -42,7 +42,7 @@ server
 
 ## Process de dev
 
-1. Générer une requête graphQL dans `graphql/genqlient.graphql` :
+1. Créer une requête graphQL dans `graphql/genqlient.graphql` :
 
 ```graphql
 query GetTotal {

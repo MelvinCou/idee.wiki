@@ -8,7 +8,7 @@
 ## Arborescence
 
 ```sh
-database
+datatourisme
 ├── app # Sources du serveur php, ne pas toucher
 ├── dataset
 │   └── kb

@@ -55,7 +55,7 @@ query GetTotal {
 2. Lancer la génération en code Golang :
 
 ```sh
-go run github.com/Khan/genqlient
+genqlient
 ```
 
 3. Réutiliser le code généré de `graphql/generated.go` dans un controller :

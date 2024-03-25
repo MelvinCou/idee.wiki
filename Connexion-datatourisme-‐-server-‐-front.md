@@ -1,5 +1,7 @@
 # Datatourisme
 
+![Infra schema](https://github.com/MelvinCou/idee/assets/113338357/5e817ff6-65e6-4870-a861-3fb2792be80c)
+
 ## Composants principaux
 
 - Base de données Blazegraph, contient toutes les données

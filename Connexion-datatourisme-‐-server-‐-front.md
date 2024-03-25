@@ -44,7 +44,11 @@ server
 
 ## Process de dev
 
-1. Créer une requête graphQL dans `graphql/genqlient.graphql` :
+1. Tester avec postman :
+
+![postman](https://github.com/MelvinCou/idee/assets/113338357/27462c0a-836d-4c7f-adc1-59e2e9837050)
+
+2. Créer une requête graphQL dans `graphql/genqlient.graphql` :
 
 ```graphql
 query GetTotal {
@@ -54,13 +58,13 @@ query GetTotal {
 }
 ```
 
-2. Lancer la génération en code Golang :
+3. Lancer la génération en code Golang :
 
 ```sh
 genqlient
 ```
 
-3. Réutiliser le code généré de `graphql/generated.go` dans un controller :
+4. Réutiliser le code généré de `graphql/generated.go` dans un controller :
 
 ```go
 package controllers
@@ -81,7 +85,7 @@ func Total(ctx *gin.Context) {
 }
 ```
 
-4. Générer la documentation Swagger pour pouvoir être réutilisé dans le front :
+5. Générer la documentation Swagger pour pouvoir être réutilisé dans le front :
 
 ```sh
 swag init

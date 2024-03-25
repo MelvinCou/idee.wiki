@@ -77,9 +77,9 @@ import (
 )
 
 func Total(ctx *gin.Context) {
-	r, err := graphql.GetTotal(ctx, graphql.Client) # méthode disponible dans graphql/generated.go
+	r, err := graphql.GetTotal(ctx, graphql.Client) // méthode disponible dans graphql/generated.go
 	if err != nil {
-		ctx.JSON(http.StatusInternalServerError, err.Error())
+		ctx.JSON(http.StatusInternalServerError, ctx.Error(err))
 	}
 	ctx.JSON(http.StatusOK, r)
 }

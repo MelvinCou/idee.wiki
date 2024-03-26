@@ -58,6 +58,8 @@ query GetTotal {
 }
 ```
 
+Pour faire des requêtes paramétrées, voir [la doc de la lib golang](https://github.com/Khan/genqlient/blob/main/docs/introduction.md).
+
 3. Lancer la génération en code Golang :
 
 ```sh

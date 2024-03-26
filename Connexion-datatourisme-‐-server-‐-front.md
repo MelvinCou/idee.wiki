@@ -56,6 +56,21 @@ query GetTotal {
     total
   }
 }
+
+# Exemple avec des paramètres
+query GetRdfType($type: String) {
+  poi(filters: [
+    {
+        rdf_type: {
+            _eq: $type
+        }
+      }
+  ]) {
+    results {
+        rdf_type
+    }
+  }
+}
 ```
 
 Pour faire des requêtes paramétrées (filters, sort...), voir [la doc de la lib golang](https://github.com/Khan/genqlient/blob/main/docs/introduction.md).

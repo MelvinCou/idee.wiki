@@ -38,7 +38,7 @@ server
 │   ├── client.go # Client sur serveur php
 │   ├── generated.go  # Fichier généré par un outil cli, ne pas modifier. À réutiliser par les controllers
 │   ├── genqlient.graphql # Requêtes graphQL à écrire
-│   └── schema.graphql # Schéma des données mise à disposition par datatourisme, ne pas modifier
+│   └── schema.graphql # Schéma des données mis à disposition par datatourisme, ne pas modifier
 └── main.go # point d'entrée du programme
 ```
 

@@ -123,16 +123,16 @@ npm run swagger
 
 2. Utiliser les fichiers générés dans le dossier `api` :
 
-```ts
+```vue
 <script setup lang="ts">
 import { Total } from "./api/Total";
 import { ref } from "vue";
 const api = new Total({
   baseUrl: import.meta.env.VITE_API_URL # Or app.config.globalProperties.$api_url
 });
-const ping = ref();
+const total = ref();
 const totalList = async () => {
-  ping.value = (await api.totalList()).data;
+  total.value = (await api.totalList()).data;
 }
 totalList();
 </script>

@@ -69,7 +69,7 @@ query GetRdfType($type: String) {
         rdf_type: {
             _eq: $type
         }
-      }
+    }
   ]) {
     results {
         rdf_type

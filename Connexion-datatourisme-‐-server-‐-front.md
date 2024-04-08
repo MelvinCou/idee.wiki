@@ -121,7 +121,7 @@ swag init
 npm run swagger
 ```
 
-2. Utiliser les fichiers générés dans le dossier `api` :
+2. Utiliser les fichiers générés du dossier `api` :
 
 ```vue
 <script setup lang="ts">

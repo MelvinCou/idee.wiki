@@ -77,15 +77,27 @@ query GetRdfType($type: String) {
   }
 }
 
-# Exemple pour récupérer les villes dans lesquels il se passe qqch
-query GetCities {
-    poi {
+# Exemple pour ne récupérer que ce qui se passe à Nantes
+query Poi {
+    poi(size: 100, filters: [
+    {
+        isLocatedAt: {
+            schema_address: {
+                hasAddressCity: {
+                    rdfs_label: {
+                        _text: "Nantes"
+                    }
+                }
+            }
+        }
+    }
+  ]) {
         results {
             isLocatedAt {
                 schema_address {
-                    hasAddressCity { 
+                    hasAddressCity {
                         rdfs_label {
-                            value # Nom de la ville
+                            value
                             lang
                         }
                     }

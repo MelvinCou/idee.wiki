@@ -76,6 +76,24 @@ query GetRdfType($type: String) {
     }
   }
 }
+
+# Exemple pour récupérer les villes dans lesquels il se passe qqch
+query GetCities {
+    poi {
+        results {
+            isLocatedAt {
+                schema_address {
+                    hasAddressCity { 
+                        rdfs_label {
+                            value # Nom de la ville
+                            lang
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
 ```
 
 Pour faire des requêtes paramétrées (filters, sort...), voir [la doc de la lib golang](https://github.com/Khan/genqlient/blob/main/docs/introduction.md).

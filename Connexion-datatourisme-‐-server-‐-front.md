@@ -48,6 +48,11 @@ server
 
 ![postman](https://github.com/MelvinCou/idee/assets/113338357/27462c0a-836d-4c7f-adc1-59e2e9837050)
 
+Ressources :
+
+- [Référence complète des champs disponibles](https://datatourisme.frama.io/api/#/api/reference)
+- [Paramètres de requête (pagination, filtres...)](https://datatourisme.frama.io/api/#/api/arguments)
+
 2. Créer une requête graphQL dans `graphql/genqlient.graphql` :
 
 ```graphql

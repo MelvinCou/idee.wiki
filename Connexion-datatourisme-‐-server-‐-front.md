@@ -115,3 +115,25 @@ swag init
 
 # Front
 
+1. Mettre à jour le client pour les requêtes vers le back :
+
+```sh
+npm run swagger
+```
+
+2. Utiliser les fichiers générés dans le dossier `api` :
+
+```ts
+<script setup lang="ts">
+import { Total } from "./api/Total";
+import { ref } from "vue";
+const api = new Total({
+  baseUrl: import.meta.env.VITE_API_URL # Or app.config.globalProperties.$api_url
+});
+const ping = ref();
+const totalList = async () => {
+  ping.value = (await api.totalList()).data;
+}
+totalList();
+</script>
+```

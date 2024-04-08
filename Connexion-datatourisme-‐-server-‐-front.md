@@ -78,7 +78,7 @@ query GetRdfType($type: String) {
 }
 
 # Exemple pour ne récupérer que ce qui se passe à Nantes
-query Poi {
+query GetNantes {
     poi(size: 100, filters: [
     {
         isLocatedAt: {

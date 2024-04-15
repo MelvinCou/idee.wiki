@@ -158,7 +158,7 @@ npm run swagger
 import { Total } from "./api/Total";
 import { ref } from "vue";
 const api = new Total({
-  baseUrl: import.meta.env.VITE_API_URL # Or app.config.globalProperties.$api_url
+  baseUrl: import.meta.env.VITE_API_URL
 });
 const total = ref();
 const totalList = async () => {
